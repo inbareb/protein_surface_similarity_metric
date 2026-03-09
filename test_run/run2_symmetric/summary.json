@@ -1,0 +1,164 @@
+{
+  "version": "1.3",
+  "mode": "symmetric",
+  "reference": "1cqw.pdb",
+  "variant": "6ip9.pdb",
+  "scores": {
+    "S_global": 0.359324,
+    "S_epitope": 0.158413,
+    "COV": 0.179775,
+    "Q_norm": 0.643547,
+    "T_norm": 0.79302,
+    "P": 0.908985,
+    "components_active": [
+      "cov",
+      "p",
+      "q",
+      "t"
+    ]
+  },
+  "surface_residue_counts": {
+    "R_ref": 137,
+    "R_variant": 73,
+    "A_shared": 32,
+    "B_ref_only": 105,
+    "C_variant_only": 41
+  },
+  "top_divergent_positions": [
+    {
+      "position": 125,
+      "residue_number_ref": NaN,
+      "aa_ref": "-",
+      "aa_variant": "H",
+      "regime": "C",
+      "s_i": -0.9,
+      "weighted_contribution": -0.7896
+    },
+    {
+      "position": 264,
+      "residue_number_ref": 268.0,
+      "aa_ref": "E",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.7385
+    },
+    {
+      "position": 121,
+      "residue_number_ref": NaN,
+      "aa_ref": "-",
+      "aa_variant": "D",
+      "regime": "C",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6987
+    },
+    {
+      "position": 181,
+      "residue_number_ref": 186.0,
+      "aa_ref": "K",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.69
+    },
+    {
+      "position": 153,
+      "residue_number_ref": 158.0,
+      "aa_ref": "E",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6488
+    },
+    {
+      "position": 26,
+      "residue_number_ref": 41.0,
+      "aa_ref": "R",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6386
+    },
+    {
+      "position": 45,
+      "residue_number_ref": 60.0,
+      "aa_ref": "R",
+      "aa_variant": "R",
+      "regime": "C",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6309
+    },
+    {
+      "position": 201,
+      "residue_number_ref": 206.0,
+      "aa_ref": "K",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6277
+    },
+    {
+      "position": 63,
+      "residue_number_ref": 78.0,
+      "aa_ref": "I",
+      "aa_variant": "K",
+      "regime": "C",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6277
+    },
+    {
+      "position": 261,
+      "residue_number_ref": 265.0,
+      "aa_ref": "R",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6032
+    }
+  ],
+  "charge_map_summary": {
+    "ref_net_surface_charge": -11.4,
+    "variant_net_surface_charge": -5.7,
+    "charge_difference": 5.7,
+    "charge_reversals": [
+      {
+        "position": 89,
+        "ref_charge": -1.0,
+        "variant_charge": 0.1
+      },
+      {
+        "position": 136,
+        "ref_charge": -1.0,
+        "variant_charge": 1.0
+      },
+      {
+        "position": 165,
+        "ref_charge": 1.0,
+        "variant_charge": -1.0
+      },
+      {
+        "position": 189,
+        "ref_charge": -1.0,
+        "variant_charge": 1.0
+      },
+      {
+        "position": 292,
+        "ref_charge": -1.0,
+        "variant_charge": 1.0
+      }
+    ]
+  },
+  "parameters": {
+    "lambda1": 0.7,
+    "lambda2": 0.3,
+    "alpha": 0.7,
+    "threshold": 30.0,
+    "threshold_type": "absolute",
+    "profile_features": [
+      "charge",
+      "hydrophobicity",
+      "hbd",
+      "hba"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+2026-02-19 16:50:40,735 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:50:40,763 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:50:40,789 INFO surface_similarity.io.alignment — Alignment (sequence): length=306, identity=27.5%, gaps=197
+2026-02-19 16:50:41,278 INFO surface_similarity.io.writers — Written: test_run/run1_baseline/per_residue_scores.csv
+2026-02-19 16:50:41,280 INFO surface_similarity.io.writers — Written: test_run/run1_baseline/charge_map.csv
+2026-02-19 16:50:41,280 INFO surface_similarity.io.writers — Written: test_run/run1_baseline/summary.json
+2026-02-19 16:50:44,082 INFO surface_similarity.cli — Pair run complete in 3.55 s. S_global = 0.3865

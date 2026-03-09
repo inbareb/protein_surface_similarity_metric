@@ -1,0 +1,4 @@
+name	pdb	chain	group
+1cqw_self	/home/inbar/repo/oracle/examples/1cqw/1cqw.pdb	A	control
+6ip9_variant	/home/inbar/repo/oracle/examples/6ip9/6ip9.pdb	A	divergent
+1uao_peptide	/home/inbar/repo/oracle/examples/1uao/1uao.pdb	A	divergent

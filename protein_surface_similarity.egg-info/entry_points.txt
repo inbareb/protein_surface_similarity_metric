@@ -1,0 +1,2 @@
+[console_scripts]
+pss = surface_similarity.cli:main

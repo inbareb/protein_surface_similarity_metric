@@ -1,0 +1,4 @@
+rank,name,S_global,S_epitope,COV,Q_norm,T_norm,P,n_surface_ref,n_surface_variant,n_shared,n_charge_reversals,net_charge_ref,net_charge_variant,top_divergent_positions,group,error
+1,1cqw_self,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,137,137,137,0,-9.5000,-9.5000,W300W;C273C;P226P;S295S;E211E;E296E;P246P;W214W;H70H;L106L,control,
+2,6ip9_variant,0.3865,0.1584,0.2336,0.6435,0.8185,0.9090,137,73,32,5,-11.4000,-5.7000,-nanH;E268.0b;-nanD;K186.0b;E158.0b;R41.0b;R60.0R;K206.0b;I78.0K;R265.0b,divergent,
+3,1uao_peptide,0.1664,0.1862,0.0511,0.8071,0.7516,0.4606,137,10,7,0,-10.5000,-2.0000,R299b;E268b;K186b;D87b;D37E;E158b;R41b;E132b;K206b;R265b,divergent,

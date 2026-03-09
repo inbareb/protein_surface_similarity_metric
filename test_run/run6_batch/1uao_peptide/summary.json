@@ -1,0 +1,138 @@
+{
+  "version": "1.3",
+  "mode": "baseline",
+  "reference": "1cqw.pdb",
+  "variant": "1uao.pdb",
+  "scores": {
+    "S_global": 0.166446,
+    "S_epitope": 0.186188,
+    "COV": 0.051095,
+    "Q_norm": 0.807055,
+    "T_norm": 0.75164,
+    "P": 0.460582,
+    "components_active": [
+      "cov",
+      "p",
+      "q",
+      "t"
+    ]
+  },
+  "surface_residue_counts": {
+    "R_ref": 137,
+    "R_variant": 10,
+    "A_shared": 7,
+    "B_ref_only": 130,
+    "C_variant_only": 3
+  },
+  "top_divergent_positions": [
+    {
+      "position": 284,
+      "residue_number_ref": 299,
+      "aa_ref": "R",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.868
+    },
+    {
+      "position": 253,
+      "residue_number_ref": 268,
+      "aa_ref": "E",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.7385
+    },
+    {
+      "position": 171,
+      "residue_number_ref": 186,
+      "aa_ref": "K",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.69
+    },
+    {
+      "position": 72,
+      "residue_number_ref": 87,
+      "aa_ref": "D",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6838
+    },
+    {
+      "position": 22,
+      "residue_number_ref": 37,
+      "aa_ref": "D",
+      "aa_variant": "E",
+      "regime": "C",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6777
+    },
+    {
+      "position": 143,
+      "residue_number_ref": 158,
+      "aa_ref": "E",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6488
+    },
+    {
+      "position": 26,
+      "residue_number_ref": 41,
+      "aa_ref": "R",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6386
+    },
+    {
+      "position": 117,
+      "residue_number_ref": 132,
+      "aa_ref": "E",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6347
+    },
+    {
+      "position": 191,
+      "residue_number_ref": 206,
+      "aa_ref": "K",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6277
+    },
+    {
+      "position": 250,
+      "residue_number_ref": 265,
+      "aa_ref": "R",
+      "aa_variant": "b",
+      "regime": "B",
+      "s_i": -0.9,
+      "weighted_contribution": -0.6032
+    }
+  ],
+  "charge_map_summary": {
+    "ref_net_surface_charge": -10.5,
+    "variant_net_surface_charge": -2.0,
+    "charge_difference": 8.5,
+    "charge_reversals": []
+  },
+  "parameters": {
+    "lambda1": 0.7,
+    "lambda2": 0.3,
+    "alpha": 0.7,
+    "threshold": 30.0,
+    "threshold_type": "absolute",
+    "profile_features": [
+      "charge",
+      "hydrophobicity",
+      "hbd",
+      "hba"
+    ]
+  }
+}

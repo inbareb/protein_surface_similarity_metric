@@ -1,0 +1,4 @@
+position,residue_number_ref,aa_ref,aa_test,charge_ref,charge_test,charge_change,sasa_ref,regime
+0,1,K,E,1.0000,-1.0000,-2.0000,206.0165,A
+1,2,A,A,0.0000,0.0000,0.0000,50.7479,A
+2,3,E,E,-1.0000,-1.0000,0.0000,182.5378,A

@@ -1,0 +1,4 @@
+name	pdb	chain	group
+variant_A	charge_reversal/variant.pdb	A	group1
+variant_B	identical_pair/variant.pdb	A	group1
+variant_C	charge_reversal/variant.pdb	A	group2

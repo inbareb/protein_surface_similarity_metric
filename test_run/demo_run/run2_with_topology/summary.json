@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "mode": "baseline",
+  "reference": "ref.pdb",
+  "test": "variant.pdb",
+  "scores": {
+    "S_global": 0.778333,
+    "S_epitope": null,
+    "COV": 1.0,
+    "Q_norm": 0.683333,
+    "T_norm": 1.0,
+    "components_active": [
+      "cov",
+      "q",
+      "t"
+    ]
+  },
+  "surface_residue_counts": {
+    "R_ref": 3,
+    "R_test": 3,
+    "A_shared": 3,
+    "B_ref_only": 0,
+    "C_test_only": 0
+  },
+  "top_divergent_positions": [
+    {
+      "position": 0,
+      "residue_number_ref": 1,
+      "aa_ref": "K",
+      "aa_test": "E",
+      "regime": "A",
+      "s_i": -0.9,
+      "weighted_contribution": -0.9
+    },
+    {
+      "position": 1,
+      "residue_number_ref": 2,
+      "aa_ref": "A",
+      "aa_test": "A",
+      "regime": "A",
+      "s_i": 1.0,
+      "weighted_contribution": 1.0
+    },
+    {
+      "position": 2,
+      "residue_number_ref": 3,
+      "aa_ref": "E",
+      "aa_test": "E",
+      "regime": "A",
+      "s_i": 1.0,
+      "weighted_contribution": 1.0
+    }
+  ],
+  "charge_map_summary": {
+    "ref_net_surface_charge": 0.0,
+    "test_net_surface_charge": -2.0,
+    "charge_difference": -2.0,
+    "charge_reversals": [
+      {
+        "position": 0,
+        "ref_charge": 1.0,
+        "test_charge": -1.0
+      }
+    ]
+  },
+  "parameters": {
+    "alpha": 0.7,
+    "threshold": 30.0,
+    "threshold_type": "absolute",
+    "sasa_weighted": false
+  }
+}

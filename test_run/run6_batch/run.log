@@ -1,0 +1,24 @@
+2026-02-19 16:51:25,707 INFO surface_similarity.cli — Loaded 3 variant(s) from test_run/batch_manifest.tsv
+2026-02-19 16:51:26,052 INFO surface_similarity.batch — Processing variant: 1cqw_self
+2026-02-19 16:51:26,197 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:51:26,281 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:51:26,312 INFO surface_similarity.io.alignment — Alignment (sequence): length=295, identity=100.0%, gaps=0
+2026-02-19 16:51:26,337 INFO surface_similarity.io.writers — Written: test_run/run6_batch/1cqw_self/per_residue_scores.csv
+2026-02-19 16:51:26,340 INFO surface_similarity.io.writers — Written: test_run/run6_batch/1cqw_self/charge_map.csv
+2026-02-19 16:51:26,341 INFO surface_similarity.io.writers — Written: test_run/run6_batch/1cqw_self/summary.json
+2026-02-19 16:51:28,980 INFO surface_similarity.batch — Processing variant: 6ip9_variant
+2026-02-19 16:51:29,128 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:51:29,162 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:51:29,180 INFO surface_similarity.io.alignment — Alignment (sequence): length=306, identity=27.5%, gaps=197
+2026-02-19 16:51:29,202 INFO surface_similarity.io.writers — Written: test_run/run6_batch/6ip9_variant/per_residue_scores.csv
+2026-02-19 16:51:29,204 INFO surface_similarity.io.writers — Written: test_run/run6_batch/6ip9_variant/charge_map.csv
+2026-02-19 16:51:29,204 INFO surface_similarity.io.writers — Written: test_run/run6_batch/6ip9_variant/summary.json
+2026-02-19 16:51:31,831 INFO surface_similarity.batch — Processing variant: 1uao_peptide
+2026-02-19 16:51:31,945 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:51:31,948 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 16:51:31,966 INFO surface_similarity.io.alignment — Alignment (sequence): length=295, identity=60.0%, gaps=285
+2026-02-19 16:51:31,986 INFO surface_similarity.io.writers — Written: test_run/run6_batch/1uao_peptide/per_residue_scores.csv
+2026-02-19 16:51:31,987 INFO surface_similarity.io.writers — Written: test_run/run6_batch/1uao_peptide/charge_map.csv
+2026-02-19 16:51:31,987 INFO surface_similarity.io.writers — Written: test_run/run6_batch/1uao_peptide/summary.json
+2026-02-19 16:51:34,162 INFO surface_similarity.io.writers — Written: test_run/run6_batch/batch/batch_summary.csv
+2026-02-19 16:51:35,784 INFO surface_similarity.cli — Batch run complete in 10.16 s. 3 variants processed.

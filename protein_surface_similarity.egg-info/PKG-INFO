@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: protein-surface-similarity
+Version: 1.3.0
+Summary: Multi-component protein surface similarity scoring pipeline
+Requires-Python: >=3.9
+Requires-Dist: biopython>=1.80
+Requires-Dist: freesasa>=2.1.0
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: matplotlib>=3.7.0
+Requires-Dist: seaborn>=0.12.0
+Requires-Dist: click>=8.1.0
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

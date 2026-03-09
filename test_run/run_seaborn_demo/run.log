@@ -1,0 +1,7 @@
+2026-02-19 17:47:07,690 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 17:47:07,690 INFO surface_similarity.io.sasa_compute — SASA computed using FreeSASA (probe_radius=1.40 Å).
+2026-02-19 17:47:07,721 INFO surface_similarity.io.alignment — Alignment (sequence): length=3, identity=66.7%, gaps=0
+2026-02-19 17:47:08,328 INFO surface_similarity.io.writers — Written: test_run/run_seaborn_demo/per_residue_scores.csv
+2026-02-19 17:47:08,329 INFO surface_similarity.io.writers — Written: test_run/run_seaborn_demo/charge_map.csv
+2026-02-19 17:47:08,329 INFO surface_similarity.io.writers — Written: test_run/run_seaborn_demo/summary.json
+2026-02-19 17:47:10,648 INFO surface_similarity.cli — Pair run complete in 3.02 s. S_global = 0.6833
